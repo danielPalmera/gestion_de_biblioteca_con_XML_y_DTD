@@ -1,0 +1,23 @@
+<biblioteca>
+    <libro>
+        <titulo>El Quijote</titulo>
+        <author>Cervantes</author>
+        <editorial>Planeta</editorial>
+        <anio>1605</anio>
+        <categoria>novela</categoria>
+    </libro>
+    <libro>
+        <titulo>El fin de la Eternidad</titulo>
+        <author>Isaac Asimov</author>
+        <editorial>Doubleday</editorial>
+        <anio>1987</anio>
+        <categoria>novela</categoria>
+    </libro>
+    <libro>
+        <titulo>Las bóvedas de acero</titulo>
+        <author>Isaac Asimov</author>
+        <editorial>Doubleday</editorial>
+        <anio>1954</anio>
+        <categoria>novela</categoria>
+    </libro>
+</biblioteca>
